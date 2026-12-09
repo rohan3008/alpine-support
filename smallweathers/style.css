@@ -1,0 +1,50 @@
+/* Small Weathers site: the app's own colours (DesignKit Tone): cream paper and brown ink, night and cream in
+   dark mode. System serif faces only, so the pages load nothing from anyone else. */
+:root {
+  --paper: #F5EEDF;
+  --sheet: #FBF6EC;
+  --ink: #4A2A1D;
+  --ink-soft: #6E4E3F;
+  --rust: #9A4F36;
+  --rule: #D9CBB2;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #130F0D;
+    --sheet: #1C1613;
+    --ink: #F1E7D6;
+    --ink-soft: #C9BBA8;
+    --rust: #D08A6E;
+    --rule: #3A302B;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 18px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+main { max-width: 660px; margin: 0 auto; padding: 36px 16px 64px; }
+header { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+header img { width: 76px; height: 76px; border-radius: 17px; flex: none; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0; font-weight: 600; letter-spacing: 0.01em; }
+.tag { margin: 4px 0 0; color: var(--ink-soft); font-style: italic; }
+h2 {
+  font-size: 0.95rem; font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.1em; font-weight: 600;
+  color: var(--rust); margin: 40px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--rule);
+}
+h3 { font-size: 1.05rem; margin: 22px 0 4px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--rust); text-underline-offset: 2px; }
+.help {
+  background: var(--sheet); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 18px; margin: 8px 0 16px;
+}
+.contact { background: var(--sheet); border: 1px solid var(--rule); border-radius: 12px; padding: 12px 18px; overflow-wrap: anywhere; }
+.email { font-weight: 600; user-select: all; }
+footer { margin-top: 48px; color: var(--ink-soft); font-size: 0.9rem; }
+footer a { color: inherit; }
